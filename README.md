@@ -1,5 +1,7 @@
 # 奶蛙的小屋 · Milo's Pet House
 
+**▶ 在线试玩 / Live demo: https://287603143-art.github.io/naiwa-pet-house/**
+
 一个装在单个 HTML 文件里的虚拟宠物养成小屋。主角是奶蛙 Milo：一只黄色圆润的青蛙，绿色圆眼睛，奶白色大肚腩。
 
 **零依赖、零联网、一个文件** —— 下载 `index.html`，用浏览器打开就能玩，存档自动保存在浏览器本地。
